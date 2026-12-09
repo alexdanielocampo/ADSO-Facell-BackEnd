@@ -1,4 +1,23 @@
 $kind: http-request
-url: ""
-method: GET
+url: http://127.0.0.1:5000/api/v1/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Tenis Nike azules t 177\",\r
+
+    \    \"description\": \"Tenis Nike azules talla 17\",\r
+
+    \    \"price\": 250000,\r
+
+    \    \"stock\": 20,\r
+
+    \    \"category_id\": 1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: '"{{json_web_token_0dek}}"'
 order: 1000

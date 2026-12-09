@@ -1,5 +1,6 @@
 from flask import Blueprint, jsonify, request
 from src.models.products import Products
+from src.utils.auth import token_required
 
 products_bp = Blueprint('products_v1', __name__, url_prefix='/api/v1')
 

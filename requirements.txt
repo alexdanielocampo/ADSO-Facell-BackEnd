@@ -12,3 +12,4 @@ PyMySQL==1.2.4
 SQLAlchemy==2.1.9
 typing_extensions==4.16.0
 Werkzeug==3.1.9
+PyJWT==2.15.1
