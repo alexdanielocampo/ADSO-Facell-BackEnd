@@ -1,4 +1,5 @@
 $kind: http-request
+name: Actualizar Productos
 url: ""
 method: GET
-order: 2000
+order: 4000

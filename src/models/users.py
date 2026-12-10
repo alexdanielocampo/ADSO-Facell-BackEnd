@@ -5,7 +5,7 @@ import enum
 
 class Role(str, enum.Enum):
     ADMIN = 'ADMIN'
-    SELLER = 'SELLLER'
+    SELLER = 'SELLER'
     # NCFC: PENDING is the role every new user gets when registering.
     # NCFC: A PENDING user can log in, but every endpoint protected with
     # NCFC: @role_required answers 403 until an ADMIN assigns a real role
